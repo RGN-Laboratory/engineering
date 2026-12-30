@@ -290,7 +290,7 @@
     <footer>
       <span>© 2026 RGN Laboratory. All rights reserved.</span
       ><a href="https://github.com/RGN-Laboratory">GitHub</a>
-    </footer>
+    <nav aria-label="RGN legal pages" style="display:flex;flex-wrap:wrap;gap:.6rem 1rem;width:100%;margin-top:1rem;padding-top:1rem;border-top:1px solid #333"><a href="https://rgnlabs.in/about.html">About Us</a><a href="https://rgnlabs.in/contact.html">Contact Us</a><a href="https://rgnlabs.in/privacy-policy.html">Privacy Policy</a><a href="https://rgnlabs.in/terms.html">Terms</a><a href="https://rgnlabs.in/disclaimer.html">Disclaimer</a><a href="https://rgnlabs.in/cookie-policy.html">Cookie Policy</a><a href="https://rgnlabs.in/editorial-policy.html">Editorial Policy</a></nav></footer>
     <script>
       const $ = (s) => document.querySelector(s),
         still = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -315,7 +315,7 @@
           return +i.value;
         });
         $("#read").textContent =
-          `Gear ratio ${(T2 / T1).toFixed(2)}:1. Output ${((N * T1) / T2).toFixed(1)} rpm, opposite direction. Ideal torque × ${(T2 / T1).toFixed(2)}.`;
+          `Gear ratio ${(T2 / T1).toFixed(2)}:1. Output ${((N * T1) / T2).toFixed(1)} rpm, opposite direction. Ideal torque Ã— ${(T2 / T1).toFixed(2)}.`;
         if (still && w) frame(0);
       }
       function gear(ctx, x, y, T, m, rot, col) {
